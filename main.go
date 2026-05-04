@@ -32,7 +32,7 @@ func main() {
 	http.HandleFunc("/ready", readyHandler)
 
 	addr := fmt.Sprintf(":%s", port)
-	log.Printf("Starting loreli-funk server on %s", addr)
+	log.Printf("Starting loreli-funky-town server on %s", addr)
 	log.Printf("Endpoints: / /health /ready")
 
 	if err := http.ListenAndServe(addr, nil); err != nil {
